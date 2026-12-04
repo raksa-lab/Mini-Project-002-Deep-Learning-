@@ -1,0 +1,140 @@
+{
+  "model_name": "YOLO26s",
+  "architecture": "YOLO26s Object Detector (120 layers, 9.47M params, 20.8 GFLOPs)",
+  "input_type": "RGB Image Detection (640x640, Test Split: 1,601 imgs / 3,163 instances)",
+  "evaluation_protocol": "Object Detection (Ultralytics .val(split='test')) \u2014 single-frame image split; mAP@50=0.8915, mAP@50-95=0.7401",
+  "model_size_mb": 19.37,
+  "detection_summary": {
+    "split": "test",
+    "precision": 0.8618,
+    "recall": 0.8639,
+    "f1_score": 0.8629,
+    "map50": 0.8915,
+    "map50_95": 0.7401,
+    "inference_ms": 8.7,
+    "approx_fps": 88.4
+  },
+  "confusion_matrix_image": "confusion_matrix_normalized.png",
+  "report_9class": {
+    "Standing": {
+      "precision": 0.7416,
+      "recall": 0.4223,
+      "f1-score": 0.5382,
+      "map50": 0.5298,
+      "map50_95": 0.3147,
+      "support": 663
+    },
+    "Sitting": {
+      "precision": 0.97,
+      "recall": 0.9965,
+      "f1-score": 0.983,
+      "map50": 0.9937,
+      "map50_95": 0.7683,
+      "support": 565
+    },
+    "Walking": {
+      "precision": 0.9452,
+      "recall": 0.975,
+      "f1-score": 0.9599,
+      "map50": 0.9819,
+      "map50_95": 0.8193,
+      "support": 407
+    },
+    "Running": {
+      "precision": 0.916,
+      "recall": 0.9079,
+      "f1-score": 0.9119,
+      "map50": 0.9544,
+      "map50_95": 0.8021,
+      "support": 304
+    },
+    "Bending": {
+      "precision": 0.8089,
+      "recall": 0.962,
+      "f1-score": 0.8788,
+      "map50": 0.9779,
+      "map50_95": 0.9279,
+      "support": 79
+    },
+    "Falling": {
+      "precision": 0.768,
+      "recall": 0.884,
+      "f1-score": 0.8219,
+      "map50": 0.8876,
+      "map50_95": 0.707,
+      "support": 431
+    },
+    "Lying": {
+      "precision": 0.7509,
+      "recall": 0.7121,
+      "f1-score": 0.731,
+      "map50": 0.7595,
+      "map50_95": 0.4822,
+      "support": 528
+    },
+    "Losing Balance": {
+      "precision": 0.9799,
+      "recall": 1.0,
+      "f1-score": 0.9898,
+      "map50": 1.0,
+      "map50_95": 0.9785,
+      "support": 56
+    },
+    "Exercising": {
+      "precision": 0.8763,
+      "recall": 0.9154,
+      "f1-score": 0.8954,
+      "map50": 0.9387,
+      "map50_95": 0.861,
+      "support": 130
+    },
+    "accuracy": 0.7979,
+    "total_support": 3163,
+    "macro avg": {
+      "precision": 0.8619,
+      "recall": 0.8639,
+      "f1-score": 0.8567,
+      "support": 3163
+    },
+    "weighted avg": {
+      "precision": 0.8419,
+      "recall": 0.7979,
+      "f1-score": 0.8099,
+      "support": 3163
+    }
+  },
+  "report_3output": {
+    "0: Not Fainting": {
+      "precision": 0.8756,
+      "recall": 0.7965,
+      "f1-score": 0.8342,
+      "support": 2148
+    },
+    "1: Possible Fainting": {
+      "precision": 0.7924,
+      "recall": 0.8973,
+      "f1-score": 0.8416,
+      "support": 487
+    },
+    "2: Lying / Recovery": {
+      "precision": 0.7509,
+      "recall": 0.7121,
+      "f1-score": 0.731,
+      "support": 528
+    },
+    "accuracy": 0.7979,
+    "total_support": 3163,
+    "macro avg": {
+      "precision": 0.8063,
+      "recall": 0.802,
+      "f1-score": 0.8023,
+      "support": 3163
+    },
+    "weighted avg": {
+      "precision": 0.842,
+      "recall": 0.7979,
+      "f1-score": 0.8181,
+      "support": 3163
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Model,Status,3-Out Accuracy,3-Out Macro F1,3-Out Weighted F1,Fainting Precision,Fainting Recall,Fainting F1,Lying/Rec F1,9-Cls Accuracy,9-Cls Macro F1,9-Cls Weighted F1,Test Windows,Total Size (MB)
+YOLO-Pose + Bi-LSTM,Ready,0.87,0.79,0.87,0.92,0.81,0.86,0.61,0.81,0.63,0.82,6051,9.01
+MediaPipe Pose + CNN-BiLSTM-Attn,Ready,0.8,0.68,0.8,0.95,0.64,0.77,0.44,0.76,0.6,0.77,5939,7.75
+YOLO26s,Ready,0.7979,0.8023,0.8181,0.7924,0.8973,0.8416,0.731,0.7979,0.8567,0.8099,3163,19.37

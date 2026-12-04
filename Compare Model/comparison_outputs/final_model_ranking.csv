@@ -1,0 +1,4 @@
+Rank,Model,Composite Score,3-Out Accuracy,Fainting Recall,Fainting Precision,Fainting F1,3-Out Macro F1,9-Cls Accuracy,9-Cls Macro F1,Total Size (MB)
+1,YOLO26s,0.8424,0.7979,0.8973,0.7924,0.8416,0.8023,0.7979,0.8567,19.37
+2,YOLO-Pose + Bi-LSTM,0.8160000000000001,0.87,0.81,0.92,0.86,0.79,0.81,0.63,9.01
+3,MediaPipe Pose + CNN-BiLSTM-Attn,0.7130000000000001,0.8,0.64,0.95,0.77,0.68,0.76,0.6,7.75

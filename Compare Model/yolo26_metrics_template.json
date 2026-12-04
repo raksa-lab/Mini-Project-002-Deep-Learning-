@@ -1,0 +1,29 @@
+{
+  "model_name": "YOLO26n / YOLO26s",
+  "architecture": "End-to-End YOLO26 Classification/Detection",
+  "input_type": "RGB Frames (End-to-End)",
+  "model_size_mb": null,
+  "confusion_matrix_image": "confusion_matrix_3output_yolo26.png",
+  "report_9class": {
+    "Standing":       {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Sitting":        {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Walking":        {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Running":        {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Bending":        {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Falling":        {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Lying":          {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Losing Balance": {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "Exercising":     {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "accuracy": 0.0,
+    "macro avg":      {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "weighted avg":   {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0}
+  },
+  "report_3output": {
+    "0: Not Fainting":      {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "1: Possible Fainting": {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "2: Lying / Recovery":  {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "accuracy": 0.0,
+    "macro avg":            {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0},
+    "weighted avg":         {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0}
+  }
+}
